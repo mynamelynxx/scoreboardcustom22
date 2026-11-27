@@ -99,7 +99,7 @@ public class ScoreboardChangerClient implements ClientModInitializer {
         lines.add(parseColoredText("&#fc1a1a╠ &#00fcfc⭐ §fРанг: " + RankColors.styled(cfg.fakeRankColor, cfg.fakeRank)));
         lines.add(parseColoredText("&#fc1a1a╠ &#fcfc1a$ §fМонет: &#fcfc1a" + cfg.fakeCoins));
         lines.add(parseColoredText("&#fc1a1a╠ &#00fc00⛁ §fТокенов: &#00fc00" + cfg.fakeTokens));
-        lines.add(parseColoredText("&#fc1a1a╠ &#fc32fc❄ Снежинок: " + cfg.fakeSnowflakes));
+        lines.add(parseColoredText("&#fc1a1a╠ &#fc00a8❄ &#fcfce3Снежинок: &#fc00a8" + cfg.fakeSnowflakes));
         lines.add(parseColoredText("&#fc1a1a╠"));
         lines.add(parseColoredText("&#fc1a1a╠╣ &#fc9700Статистика"));
         lines.add(parseColoredText("&#fc1a1a╠ §fУбийств: &#fcfc32" + cfg.fakeKills));
