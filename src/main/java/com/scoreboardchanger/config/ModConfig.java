@@ -28,6 +28,7 @@ public class ModConfig {
     public String fakeCoins = "0";
     public String fakeTokens = "0";
     public String fakeSkulls = "0";
+    public String fakeSnowflakes = "0";
 
     // Stats
     public String fakeKills = "0";
@@ -128,6 +129,7 @@ public class ModConfig {
                     if (INSTANCE.shopNoMoneyMessage == null) INSTANCE.shopNoMoneyMessage = new ModConfig().shopNoMoneyMessage;
                     if (INSTANCE.chatFormat == null) INSTANCE.chatFormat = new ModConfig().chatFormat;
                     if (INSTANCE.chatRealName == null) INSTANCE.chatRealName = "";
+                    if (INSTANCE.fakeSnowflakes == null) INSTANCE.fakeSnowflakes = "0";
                 }
             } catch (Exception e) {
                 e.printStackTrace();
