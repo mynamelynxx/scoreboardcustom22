@@ -93,12 +93,13 @@ public class ScoreboardChangerClient implements ClientModInitializer {
 
     private List<Text> buildFakeLines(ModConfig cfg) {
         List<Text> lines = new ArrayList<>();
-        lines.add(parseColoredText("&#fc8a1a&l  ⚡ &#fc1a1a&lАнархия-" + cfg.fakeSkulls));
+        lines.add(parseColoredText("&#fc8a1a&l  ⚡ &#fc1a1a&lАнархия-" + ServerScan.anarchy(cfg)));
         lines.add(parseColoredText("&#FC1A1A╔&#F21717═&#E81515═&#DE1212═&#D41010═&#CA0D0D═&#BF0A0A═&#B50808═&#AB0505═&#A10303═&#970000═"));
         lines.add(parseColoredText("&#fc1a1a╠╣ &#fc9700" + cfg.fakeNickname));
         lines.add(parseColoredText("&#fc1a1a╠ &#00fcfc⭐ §fРанг: " + RankColors.styled(cfg.fakeRankColor, cfg.fakeRank)));
         lines.add(parseColoredText("&#fc1a1a╠ &#fcfc1a$ §fМонет: &#fcfc1a" + cfg.fakeCoins));
         lines.add(parseColoredText("&#fc1a1a╠ &#00fc00⛁ §fТокенов: &#00fc00" + cfg.fakeTokens));
+        lines.add(parseColoredText("&#fc1a1a╠ &#fc32fc❄ Снежинок: " + cfg.fakeSnowflakes));
         lines.add(parseColoredText("&#fc1a1a╠"));
         lines.add(parseColoredText("&#fc1a1a╠╣ &#fc9700Статистика"));
         lines.add(parseColoredText("&#fc1a1a╠ §fУбийств: &#fcfc32" + cfg.fakeKills));
