@@ -54,7 +54,7 @@ public class ScoreboardChangerScreen extends Screen {
     };
  
     private TextFieldWidget nicknameField, rankField, coinsField, tokensField,
-            skullsField, killsField, deathsField, playtimeField;
+            skullsField, snowflakesField, killsField, deathsField, playtimeField;
  
     private int selectedColorIndex = 0;
     private final List<String> colorCodes = new ArrayList<>();
@@ -117,6 +117,7 @@ public class ScoreboardChangerScreen extends Screen {
         coinsField = addField(col1X + 90, y0 + gap * 3, fW, fH, cfg.fakeCoins);
         tokensField = addField(col1X + 90, y0 + gap * 4, fW, fH, cfg.fakeTokens);
         skullsField = addField(col1X + 90, y0 + gap * 5, fW, fH, cfg.fakeSkulls);
+        snowflakesField = addField(col2X + 90, y0 + gap * 4, fW, fH, cfg.fakeSnowflakes);
  
         killsField = addField(col2X + 90, y0, fW, fH, cfg.fakeKills);
         deathsField = addField(col2X + 90, y0 + gap, fW, fH, cfg.fakeDeaths);
@@ -185,6 +186,7 @@ public class ScoreboardChangerScreen extends Screen {
         cfg.fakeCoins = coinsField.getText();
         cfg.fakeTokens = tokensField.getText();
         cfg.fakeSkulls = skullsField.getText();
+        cfg.fakeSnowflakes = snowflakesField.getText();
         cfg.fakeKills = killsField.getText();
         cfg.fakeDeaths = deathsField.getText();
         cfg.fakePlaytime = playtimeField.getText();
@@ -215,6 +217,7 @@ public class ScoreboardChangerScreen extends Screen {
         context.drawTextWithShadow(textRenderer, "Смерти:", col2X, y0 + gap + 5, 0xAAAAAA);
         context.drawTextWithShadow(textRenderer, "Наиграно:", col2X, y0 + gap * 2 + 5, 0xAAAAAA);
         context.drawTextWithShadow(textRenderer, "Свои цвета:", col2X, y0 + gap * 3 + 5, 0xAAAAAA);
+        context.drawTextWithShadow(textRenderer, "Снежинки:", col2X, y0 + gap * 4 + 5, 0xAAAAAA);
  
         String detected = ServerScan.detectedAnarchy();
         context.drawTextWithShadow(textRenderer,
@@ -225,8 +228,8 @@ public class ScoreboardChangerScreen extends Screen {
         Text coloredRank = ScoreboardChangerClient.parseColoredText(
                 RankColors.styled(colorCodes.get(selectedColorIndex), rankField.getText()));
 
-        context.drawTextWithShadow(textRenderer, "Превью:", col2X, y0 + gap * 4, 0x888888);
-        context.drawTextWithShadow(textRenderer, coloredRank, col2X, y0 + gap * 5, 0xFFFFFF);
+        context.drawTextWithShadow(textRenderer, "Превью:", col2X, y0 + gap * 5 - 4, 0x888888);
+        context.drawTextWithShadow(textRenderer, coloredRank, col2X, y0 + gap * 5 + 8, 0xFFFFFF);
         // =====================================
  
         context.drawTextWithShadow(textRenderer,
